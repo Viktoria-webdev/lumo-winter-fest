@@ -9,7 +9,8 @@
 }
 .menu {
   display: flex;
-  gap: 57px;
+  -moz-column-gap: 57px;
+       column-gap: 57px;
 }
 .menu__items {
   font-size: 14px;

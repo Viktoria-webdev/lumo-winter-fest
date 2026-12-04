@@ -19,7 +19,7 @@
 
 .menu {
     display: flex;
-    gap: 57px;
+    column-gap: 57px;
 
     &__items {
         font-size: 14px;
