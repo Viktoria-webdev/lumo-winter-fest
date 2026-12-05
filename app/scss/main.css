@@ -287,6 +287,9 @@
   border-radius: 40px;
   box-shadow: 0 4px 16px 0 rgba(51, 60, 79, 0.16);
   margin: 0 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .card__images {
@@ -337,9 +340,10 @@
     flex-wrap: wrap;
     margin: 0;
     gap: 20px;
+    justify-content: center;
   }
   .card {
-    max-width: 100%;
+    max-width: 540px;
     margin: 0;
   }
 }
@@ -451,6 +455,7 @@
 .wrap__column {
   display: flex;
   width: 100%;
+  justify-content: center;
 }
 .wrap__column > *:not(:last-child) {
   margin-right: 20px; /* Забирає зайвий простір у останнього елемента */
@@ -458,10 +463,13 @@
 .wrap-column__item {
   height: 298px;
   margin-bottom: 20px;
+  display: flex;
+  -moz-column-gap: 20px;
+       column-gap: 20px;
 }
 .wrap-column__item-img {
-  height: 298px;
-  width: 315px;
+  max-height: 298px;
+  max-width: 315px;
   text-align: center;
   overflow: hidden;
   /* Запобігає виходу за межі контейнера */
@@ -492,6 +500,27 @@
   min-width: max-content;
 }
 
+@media (max-width: 1200px) {
+  .item--1,
+.item--2,
+.item--3 {
+    min-width: 550px;
+  }
+}
+@media (max-width: 1000px) {
+  .wrap__column {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .item--1,
+.item--2,
+.item--3 {
+    min-width: 650px;
+  }
+  .wrap__column > *:not(:last-child) {
+    margin-right: 0px;
+  }
+}
 .content_wrap {
   min-width: 220px;
   padding: 27px 0 25px 43px;
@@ -526,10 +555,7 @@
   border: none;
 }
 
-@media (max-width: 834px) {
-  .wrap-column__item {
-    display: none;
-  }
+@media (max-width: 734px) {
   .item--1,
 .item--2,
 .item--3 {
@@ -550,6 +576,8 @@
     min-width: -moz-max-content;
     min-width: max-content;
   }
+}
+@media (max-width: 534px) {
   .content_wrap-img {
     margin-bottom: 15px;
   }
@@ -625,13 +653,41 @@
   }
 }
 @media (max-width: 600px) {
+  .wrap-column__item {
+    height: -webkit-max-content;
+    height: -moz-max-content;
+    height: max-content;
+    display: none;
+  }
   .wrap-column__item-img {
-    max-width: 300px;
     text-align: center;
     overflow: hidden;
   }
   .item--2 > .content_wrap {
     padding: 15px 20px 15px 20px;
+  }
+}
+@media (max-width: 600px) and (max-width: 444px) {
+  .item--1,
+.item--2,
+.item--3 {
+    width: 100%;
+    height: 200px;
+  }
+  .wrap-column__item-img {
+    width: 50%;
+    height: 100%;
+    flex-shrink: 0;
+  }
+  .wrap-column__item-img img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  .wrap-column__item {
+    -moz-column-gap: 10px;
+         column-gap: 10px;
   }
 }
 .form {
