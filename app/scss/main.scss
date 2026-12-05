@@ -247,7 +247,7 @@ main {}
     align-items: center;
     background-color: $button-color;
     border-radius: $border-radius;
-
+    transition: 0.5s all ease-in-out;
 }
 
 .btn {}

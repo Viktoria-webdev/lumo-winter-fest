@@ -42,9 +42,11 @@
     padding: 18px 55px;
     background-color: $color;
     border-radius: $border-radius;
-
+    transition: 0.5s all ease-in-out;
 }
-
+.btn__hover:hover{
+    box-shadow: 0 4px 16px 0 rgba(58, 82, 134, 0.623);
+}
 .btn__link {
     color: #fff;
     font-weight: 700;

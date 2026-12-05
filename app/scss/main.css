@@ -31,6 +31,11 @@
   padding: 18px 55px;
   background-color: #333C4F;
   border-radius: 40px;
+  transition: 0.5s all ease-in-out;
+}
+
+.btn__hover:hover {
+  box-shadow: 0 4px 16px 0 rgba(58, 82, 134, 0.623);
 }
 
 .btn__link {
@@ -332,6 +337,7 @@
   align-items: center;
   background-color: #479CFC;
   border-radius: 40px;
+  transition: 0.5s all ease-in-out;
 }
 
 @media (max-width: 986px) {
